@@ -23,6 +23,8 @@
 
 > Then to change images, colors, borders and filters, edit both `dark/theme.css` and `light/theme.css`
 
+> Images should go in the `img` folder of each theme, preferred file format is `svg`, rasterized format are file (png, jpeg, gif) for larger images.
+
 ### Compressing a theme
 
 > Once your theme is done, you should compress it using [csso](https://github.com/css/csso) for the `dark` and `light` files
