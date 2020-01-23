@@ -38,6 +38,7 @@ Once your theme is compressed, add a `readme.txt` file respecting the following 
      @Theme:com-your_company-name_of_theme
      @Author:your_company
      @Version:1.0.0.0
+     @Description:additional info
 
 Your theme will be verified then added to the catalog if it passes quality control
 
