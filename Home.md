@@ -23,7 +23,7 @@
 
 > Then to change images, colors, borders and filters, edit both `dark/theme.css` and `light/theme.css`
 
-> Images should go in the `img` folder of each theme, preferred file format is `svg`, rasterized formats are fine (`png`, `jpeg`, `gif`) for larger images.
+> Images should go in the `img` folder of each theme, preferred file format is `svg`, rasterized formats are fine (`png`, `jpeg`, `gif`) for complex images.
 
 ### Compressing a theme
 
