@@ -2,5 +2,7 @@
 
 ### Using themes
 
+> Clone then copy the desired theme in your `www/themes` folder of your OGX.JS app
+
 ### Creating new themes 
 
