@@ -19,7 +19,7 @@
 
 ### Creating new themes 
 
-> Base your work upon the `io-globules-raw` theme, which is the uncompressed default theme, and the [demo](https://github.com/globules-io/OGX.Demo) app. It is recommended to only change fonts, font sizes, and margins/padding in the `base/theme.css`file
+> Base your work upon the (io-globules-raw)[https://github.com/globules-io/OGX.Themes/tree/master/io-globules-raw] theme, which is the uncompressed default theme, and the [demo](https://github.com/globules-io/OGX.Demo) app. It is recommended to only change fonts, font sizes, and margins/padding in the `base/theme.css`file
 
 > Then to change images, colors, borders and filters, edit both `dark/theme.css` and `light/theme.css`
 
