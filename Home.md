@@ -19,7 +19,12 @@
 
 ### Creating new themes 
 
-> Base your work upon the `io-globules-raw` theme, which is the uncompressed default theme. It is recommended to only change fonts, font sizes, and margins/padding in the `base/theme.css`file
+> Base your work upon the `io-globules-raw` theme, which is the uncompressed default theme, and the demo app. It is recommended to only change fonts, font sizes, and margins/padding in the `base/theme.css`file
 
-> Then to change colors, borders and filters, edit both `dark/theme.css` and `light/theme.css`
+> Then to change images, colors, borders and filters, edit both `dark/theme.css` and `light/theme.css`
+
+### Compressing and submitting a theme
+
+> Once your theme is done, you should compress it using csso, then create a pull request. Your theme will be verified then added to the catalog
+
 
