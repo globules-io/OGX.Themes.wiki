@@ -3,6 +3,7 @@
 ### Using themes
 
 > Clone then copy the desired theme in your `www/themes` folder of your OGX.JS app.
+
 > Edit your `index.html` to reflect the chosen themes by replacing `[name]` by the name of the theme.
 
      <link href="themes/[name]/base/css/theme.min.css" rel="stylesheet" type="text/css">
