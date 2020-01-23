@@ -23,8 +23,20 @@
 
 > Then to change images, colors, borders and filters, edit both `dark/theme.css` and `light/theme.css`
 
-### Compressing and submitting a theme
+### Compressing a theme
 
-> Once your theme is done, you should compress it using [csso](https://github.com/css/csso), then create a pull request. Your theme will be verified then added to the catalog
+> Once your theme is done, you should compress it using [csso](https://github.com/css/csso) for the `dark` and `light` files
+
+     csso -i theme.css -o theme.min.css
+
+### Submitting a theme
+
+Once your theme is compressed, add a `readme.txt` file respecting the following format
+
+     @Theme:com-your_company-name_of_theme
+     @Author:your_company
+     @Version:1.0.0.0
+
+Your theme will be verified then added to the catalog if it passes quality control
 
 
