@@ -7,9 +7,15 @@
 > Edit your `index.html` to reflect the chosen themes by replacing `[name]` by the name of the theme.
 
      <link href="themes/[name]/base/css/theme.min.css" rel="stylesheet" type="text/css">
-     <link href="themes/[name]/dark/css/theme.min.css" rel="stylesheet" type="text/css">
      <link href="themes/[name]/light/css/theme.min.css" rel="stylesheet" media="(prefers-color-scheme: light)" type="text/css">
-     <link href="themes/[name]/dark/css/theme.min.css" rel="stylesheet" media="(prefers-color-scheme: no-preference), (prefers-color-scheme: light)" type="text/css">
+     <link href="themes/[name]/dark/css/theme.min.css" rel="stylesheet" media="(prefers-color-scheme: no-preference), (prefers-color-scheme: dark)" type="text/css">
+
+### Defining theme preference
+
+> If you want to force a theme if the end user has no preference, add `no-preference` to the media attribute of either the `dark` or `light` theme
+
+     "(prefers-color-scheme: no-preference)"
+
 
 ### Creating new themes 
 
