@@ -2,7 +2,13 @@
 
 ### Using themes
 
-> Clone then copy the desired theme in your `www/themes` folder of your OGX.JS app
+> Clone then copy the desired theme in your `www/themes` folder of your OGX.JS app.
+> Edit your `index.html` to reflect the chosen themes (replace [name] by the name of the theme)
+
+     <link href="themes/[name]/base/css/theme.min.css" rel="stylesheet" type="text/css">
+     <link href="themes/[name]/dark/css/theme.min.css" rel="stylesheet" type="text/css">
+     <link href="themes/[name]/light/css/theme.min.css" rel="stylesheet" media="(prefers-color-scheme: light)" type="text/css">
+     <link href="themes/[name]/dark/css/theme.min.css" rel="stylesheet" media="(prefers-color-scheme: no-preference), (prefers-color-scheme: light)" type="text/css">
 
 ### Creating new themes 
 
