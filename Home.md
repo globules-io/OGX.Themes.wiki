@@ -2,7 +2,7 @@
 
 ### Using themes
 
-> Clone then copy the desired theme in your `www/themes` folder of your OGX.JS app.
+> Clone then copy the desired theme in your `www/themes` folder of your [OGX.JS](https://github.com/globules-io/OGX.JS) app.
 
 > Edit your `index.html` to reflect the chosen themes by replacing `[name]` by the name of the theme.
 
