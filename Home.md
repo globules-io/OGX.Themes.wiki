@@ -19,3 +19,7 @@
 
 ### Creating new themes 
 
+> Base your work upon the `io-globules-raw` theme, which is the uncompressed default theme. It is recommended to only change fonts, font sizes, and margins/padding in the `base/theme.css`file
+
+> Then to change colors, borders and filters, edit both `dark/theme.css` and `light/theme.css`
+
