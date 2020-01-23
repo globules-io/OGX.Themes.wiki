@@ -25,6 +25,6 @@
 
 ### Compressing and submitting a theme
 
-> Once your theme is done, you should compress it using csso, then create a pull request. Your theme will be verified then added to the catalog
+> Once your theme is done, you should compress it using [csso](https://github.com/css/csso), then create a pull request. Your theme will be verified then added to the catalog
 
 
