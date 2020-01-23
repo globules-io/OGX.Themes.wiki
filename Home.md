@@ -27,7 +27,7 @@
 
 ### Compressing a theme
 
-> Once your theme is done, you should compress it using [csso](https://github.com/css/csso) for the `dark` and `light` files
+> Once your theme is done, you should compress it using [csso](https://github.com/css/csso) for the `base`, `dark` and `light` files
 
      csso -i theme.css -o theme.min.css
 
